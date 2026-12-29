@@ -12,7 +12,6 @@ int main(void){
         usage, store useage
         row 0 week1
         row 1 week2
-
         */
     double weeklyTotals[NUMBER_OF_WEEKS] = {0.0, 0.0};
     double dailyAverages[NUMBER_OF_WEEKS];
