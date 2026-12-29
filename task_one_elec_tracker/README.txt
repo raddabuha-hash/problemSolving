@@ -1,0 +1,3 @@
+I have found out that if i use #define instead of arrays will be better and more modern way of coding
+#define you can define constants that can be used throughout your code, making it easier to maintain and update. For example, instead of using arrays to store appliance names and usage, you could define constants for the maximum number of appliances, maximum name length, number of weeks, days in a week, and weekly limit. This approach can lead to cleaner and more readable code.
+i used double instea of the floats, because its small, and easy program and i dont have to be worried about the memmory.

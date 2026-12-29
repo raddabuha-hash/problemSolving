@@ -1,6 +1,6 @@
 #include <stdio.h>
 
-#define MAX_APPLIANCES 10
+#define MAX_APPLIANCES 5
 #define MAX_NAME_LENGTH 25
 #define NUMBER_OF_WEEKS 2
 #define DAYS_IN_WEEK 7
